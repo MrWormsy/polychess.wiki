@@ -9,7 +9,9 @@ We rode the documentation and we started to code in order to see what problems c
 
 Session 2 : 
 
-We tried to organize ourselves 
+Petit and Delage organized and created the Trello in order to give everyone a task for the future sessions.
+Combrié and Rosa-Martin started to write some basic code to play.
+All four of us rode documentation about the different terms of the subject 
 
 Session 3 : 
 
