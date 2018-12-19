@@ -4,21 +4,27 @@ Do you want to play ? First learn the rules : https://www.chess.com/learn-how-to
 
 Session 1 : 
 
-We started by taking a look at the subject. 
-We rode the documentation and we started to code in order to see what problems could happen in the future and to understand a little bit how Polychess works.
+* Reading of the subject to understand the purpose and what's expected
+* Reading of the documentation python-chess and notation used in a game
+* code in order to see what problems could happen in the future and to understand a little bit how Polychess works
 
 Session 2 : 
 
-Petit and Delage organized and created the Trello in order to give everyone a task for the future sessions.
-Combrié and Rosa-Martin started to write some basic code to play chess : player vs player, player vs AI and AI vs AI 
-All four of us rode documentation about the different essentiel terms to understand the subject. We learnt what is FEN, PGN, MinMax, Alpha-Beta,...
+* Creation of the Trello in order to give everyone a task for the future sessions (Petit and Delage)
+* Writing of code to play chess : player vs player, player vs AI and AI vs AI (Combrié and Rosa-Martin)
+* Reading of the documentation about the different essentiel terms to understand the subject. We learnt what is FEN, PGN, MinMax, Alpha-Beta,...
 
 Session 3 : 
 
-The three code for player vs player, player vs AI and AI vs AI are done.
-We started to 
-Code permettant d'évaluer à partir d'un FEN quelle équipe a le plus de chance de gagner 
+* Code for player vs player, player vs AI and AI vs AI are done
+* Begining of the writing of Min-Max and Alpha-Beta
+* Beginning of the function to save a game
+* Writing of the code that evaluates, from a FEN, which team has more chance to win  
 
+Session 4 : 
+
+* Correction of the different mistakes from the last session
+* Writing of the functions Min-Max, Alpha-Beta, save a game
 
 
 Polychess
