@@ -25,6 +25,13 @@ Session 4 :
 
 * Correction of the different mistakes from the last session
 * Writing of the functions Min-Max, Alpha-Beta, save a game
+* Writing of the documentation
+
+Session 5 : 
+
+* Writing of the code to quit a game
+* Reading of the documentation about the API lichess
+* Creation of the token
 
 
 Polychess
